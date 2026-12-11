@@ -1,3 +1,8 @@
+> **Moved.** The M4 Run Table is now in the gspc_v2 repository, folder
+> `m4_runtable/`: https://github.com/duttong/gspc_v2/tree/main/m4_runtable
+> (history included). This repository is archived; make changes there.
+> On the M4 PC, run `gspc_v2\m4_runtable\m4_runtable.ps1`.
+
 # M4 Run Table
 
 Builds the run sequence for the M4 mass spec. Scott scans what is connected
